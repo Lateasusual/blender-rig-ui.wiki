@@ -3,15 +3,22 @@
 ![](https://i.imgur.com/GlUGl9x.png)
 
 Canvas: Collection of mesh objects to draw as the UI
+
 Text Target: Text-Block to write layout data to
+
 Offset Object: Defines Rotation and Position of layout (if it's a plane, then imagine it as the background for the layout. A 2x2 Plane represents 200x200 pixels, centred on the origin)
 
 Build UI: Writes UI data to the specified text block 
+
 New UI canvas: Just makes a blank textblock and collection (default names are "Collection" and "RIGUI_Layout")
 
+
 Rig: Armature data to grab linkable bones from
+
 Bone: Bone to link button object to (selecting this in the UI will select that bone in the rig)
+
 Color: Border color for your button (In viewport shading -> Color set as Object to preview colors in the layout)
+
 
 # Using custom UI
 
